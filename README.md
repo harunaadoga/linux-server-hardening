@@ -15,6 +15,8 @@ Written for RHEL, Rocky Linux and AlmaLinux 9 and 10.
 | 03 | Hardening SSH | [Steps](./03-ssh/README.md) | [check.sh](./03-ssh/check.sh) | [▶ Watch](https://www.youtube.com/watch?v=xPjogpvOukA) |
 | 04 | Firewall with firewalld | [Steps](./04-firewall/README.md) | [check.sh](./04-firewall/check.sh) | [▶ Watch](https://www.youtube.com/watch?v=e-GcC3mW6gs) |
 | 05 | Filesystem Security | [Steps](./05-filesystem/README.md) | [check.sh](./05-filesystem/check.sh) | [▶ Watch](https://youtu.be/Ey51y6zvFD0) |
+| 06 | Kernel Hardening | [Steps](./06-kernel/README.md) | [check.sh](./06-kernel/check.sh) | [▶ Watch](https://youtu.be/FNEmJ43C2dk) |
+| 07 | SELinux | [Steps](./07-selinux/README.md) | [check.sh](./07-selinux/check.sh) | [▶ Watch](https://www.youtube.com/watch?v=JH4RzaW1mBw) |
 
 New episodes are added as they are published.
 
