@@ -37,6 +37,10 @@ Each check script only reads your system. It changes nothing.
 
 The ideas are the same, but some tools differ: ufw instead of firewalld, no `authselect` or system-wide crypto policies, `apt` instead of `dnf`, and SSH logs in `/var/log/auth.log` instead of `/var/log/secure`.
 
+## Resources
+
+Free books and references, including *The Linux Command Line* to download: [RESOURCES.md](./RESOURCES.md)
+
 ## Disclaimer
 
 The settings follow the CIS Benchmark for RHEL. This is an independent project, not affiliated with CIS or Red Hat. Review every change before you apply it to a production server.
