@@ -1,0 +1,41 @@
+# Users, groups and passwords (episode 2)
+-w /etc/passwd -p wa -k identity
+-w /etc/shadow -p wa -k identity
+-w /etc/group -p wa -k identity
+-w /etc/gshadow -p wa -k identity
+-w /etc/security/opasswd -p wa -k identity
+
+# sudo (episode 2)
+-w /etc/sudoers -p wa -k sudoers
+-w /etc/sudoers.d -p wa -k sudoers
+
+# Logins and lockouts (episode 2)
+-w /etc/pam.d -p wa -k pam
+-w /run/faillock -p wa -k logins
+
+# SSH (episode 3)
+-w /etc/ssh/sshd_config -p wa -k sshd_config
+-w /etc/ssh/sshd_config.d -p wa -k sshd_config
+
+# Firewall (episode 4)
+-w /etc/firewalld -p wa -k firewall
+
+# Kernel settings and modules (episode 6)
+-w /etc/sysctl.conf -p wa -k sysctl
+-w /etc/sysctl.d -p wa -k sysctl
+-w /etc/modprobe.d -p wa -k modules
+-a always,exit -F arch=b64 -S init_module,finit_module,delete_module -k modules
+
+# SELinux (episode 7)
+-w /etc/selinux -p wa -k selinux
+
+# Scheduled tasks
+-w /etc/crontab -p wa -k cron
+-w /etc/cron.d -p wa -k cron
+-w /var/spool/cron -p wa -k cron
+
+# The audit setup itself
+-w /etc/audit -p wa -k auditconfig
+
+# Lock the rules until the next reboot. Must be last.
+-e 2
