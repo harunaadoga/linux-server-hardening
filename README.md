@@ -19,8 +19,6 @@ Written for RHEL, Rocky Linux and AlmaLinux 9 and 10.
 | 07 | SELinux | [Steps](./07-selinux/README.md) | [check.sh](./07-selinux/check.sh) | [▶ Watch](https://www.youtube.com/watch?v=JH4RzaW1mBw) |
 | 08 | auditd | [Steps](./08-auditd/README.md) | [check.sh](./08-auditd/check.sh) | [▶ Watch](https://youtu.be/iItty_ECuW4) |
 
-New episodes are added as they are published.
-
 ## How to Use
 
 1. Watch the episode
@@ -33,6 +31,15 @@ sudo bash check.sh
 ```
 
 Each check script only reads your system. It changes nothing.
+
+To check all 8 episodes at once and get one score:
+
+```bash
+curl -O https://raw.githubusercontent.com/harunaadoga/linux-server-hardening/main/check-all.sh
+sudo bash check-all.sh
+```
+
+It shows only what failed. For the full list, run that episode's own check.sh.
 
 ## Debian and Ubuntu
 
